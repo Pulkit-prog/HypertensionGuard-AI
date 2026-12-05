@@ -1,0 +1,155 @@
+{
+  "source_title": "Antihypertensive Drugs study reference",
+  "source_description": "User-provided two-page study summary. It cites K.D. Tripathi, Essentials of Medical Pharmacology, but does not identify a textbook edition or exact textbook page numbers.",
+  "reference_pages": "1-2",
+  "classification_note": "The reference lists common side effects and important ADRs. It does not classify each reaction as predictable or unpredictable, and it notes that side-effect and ADR categories can overlap. The app preserves the reference's categories and does not infer a predictability classification.",
+  "interaction_note": "The listed interactions are examples from the supplied study reference, not a complete interaction database. Their clinical significance can depend on dose, duration, patient factors, and monitoring.",
+  "medicines": [
+    {
+      "drug_name": "Hydrochlorothiazide",
+      "drug_class": "Thiazide diuretic",
+      "side_effects": [
+        "Increased urination",
+        "Dizziness",
+        "Dehydration"
+      ],
+      "adrs": [
+        "Low potassium (hypokalaemia)",
+        "Low sodium (hyponatraemia)",
+        "High uric acid (hyperuricaemia)",
+        "High blood glucose (hyperglycaemia)"
+      ],
+      "interactions": [
+        {
+          "partner": "Digoxin",
+          "effect": "Low potassium may increase the risk of digoxin toxicity."
+        },
+        {
+          "partner": "Lithium",
+          "effect": "Lithium concentration and toxicity may increase."
+        },
+        {
+          "partner": "NSAIDs",
+          "effect": "The diuretic and blood-pressure-lowering effects may be reduced."
+        }
+      ],
+      "source_page": "1"
+    },
+    {
+      "drug_name": "Atenolol",
+      "drug_class": "Beta-1 selective beta-blocker",
+      "side_effects": [
+        "Fatigue",
+        "Dizziness",
+        "Cold extremities"
+      ],
+      "adrs": [
+        "Slow heart rate (bradycardia)",
+        "Atrioventricular (AV) block",
+        "Possible worsening of heart failure in susceptible patients"
+      ],
+      "interactions": [
+        {
+          "partner": "Verapamil",
+          "effect": "May increase the risk of bradycardia, AV block, and cardiac depression."
+        },
+        {
+          "partner": "Digoxin",
+          "effect": "May increase the risk of bradycardia."
+        },
+        {
+          "partner": "Clonidine",
+          "effect": "Withdrawal needs careful sequencing because rebound hypertension may occur."
+        }
+      ],
+      "source_page": "1"
+    },
+    {
+      "drug_name": "Amlodipine",
+      "drug_class": "Dihydropyridine calcium channel blocker",
+      "side_effects": [
+        "Headache",
+        "Flushing",
+        "Dizziness"
+      ],
+      "adrs": [
+        "Peripheral oedema",
+        "Excessive hypotension",
+        "Rarely, gingival hyperplasia"
+      ],
+      "interactions": [
+        {
+          "partner": "Simvastatin",
+          "effect": "Amlodipine may increase simvastatin exposure."
+        },
+        {
+          "partner": "Clarithromycin",
+          "effect": "May increase amlodipine exposure and blood-pressure-lowering effects."
+        },
+        {
+          "partner": "Other antihypertensives",
+          "effect": "Blood-pressure-lowering effects may add together."
+        }
+      ],
+      "source_page": "1"
+    },
+    {
+      "drug_name": "Enalapril",
+      "drug_class": "Angiotensin-converting enzyme (ACE) inhibitor",
+      "side_effects": [
+        "Dry cough",
+        "Dizziness",
+        "Weakness"
+      ],
+      "adrs": [
+        "Angioedema",
+        "High potassium (hyperkalaemia)",
+        "Acute kidney injury, particularly in susceptible patients"
+      ],
+      "interactions": [
+        {
+          "partner": "Potassium supplements or spironolactone",
+          "effect": "May increase the risk of high potassium (hyperkalaemia)."
+        },
+        {
+          "partner": "NSAIDs",
+          "effect": "May increase renal impairment risk and reduce the blood-pressure-lowering effect."
+        },
+        {
+          "partner": "Lithium",
+          "effect": "May increase the risk of lithium toxicity."
+        }
+      ],
+      "source_page": "1"
+    },
+    {
+      "drug_name": "Losartan",
+      "drug_class": "Angiotensin II type 1 (AT1) receptor blocker (ARB)",
+      "side_effects": [
+        "Dizziness",
+        "Fatigue",
+        "Low blood pressure (hypotension)"
+      ],
+      "adrs": [
+        "High potassium (hyperkalaemia)",
+        "Renal impairment",
+        "Rarely, angioedema"
+      ],
+      "interactions": [
+        {
+          "partner": "Potassium supplements or spironolactone",
+          "effect": "May increase the risk of high potassium (hyperkalaemia)."
+        },
+        {
+          "partner": "NSAIDs",
+          "effect": "May increase the risk of renal impairment."
+        },
+        {
+          "partner": "Lithium",
+          "effect": "May increase the risk of lithium toxicity."
+        }
+      ],
+      "source_page": "2"
+    }
+  ]
+}

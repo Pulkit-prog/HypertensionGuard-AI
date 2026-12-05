@@ -1,0 +1,65 @@
+scope_type,requested_category,generic_name,evidence_status,review_note
+antihypertensive,ACE inhibitor,enalapril,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,ACE inhibitor,ramipril,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,ACE inhibitor,lisinopril,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,ACE inhibitor,captopril,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,ACE inhibitor,perindopril,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,angiotensin receptor blocker,telmisartan,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,angiotensin receptor blocker,losartan,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,angiotensin receptor blocker,olmesartan,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,angiotensin receptor blocker,valsartan,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,angiotensin receptor blocker,candesartan,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,calcium channel blocker,amlodipine,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,calcium channel blocker,nifedipine,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,calcium channel blocker,cilnidipine,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,calcium channel blocker,verapamil,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,calcium channel blocker,diltiazem,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,atenolol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,metoprolol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,bisoprolol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,propranolol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,nebivolol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,beta blocker,carvedilol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,hydrochlorothiazide,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,chlorthalidone,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,indapamide,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,furosemide,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,torsemide,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,spironolactone,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,eplerenone,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,diuretic,amiloride,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,methyldopa,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,clonidine,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,doxazosin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,prazosin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,hydralazine,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+antihypertensive,other antihypertensive,minoxidil,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,painkiller,ibuprofen,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,painkiller,diclofenac,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,painkiller,naproxen,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,painkiller,aspirin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,painkiller,paracetamol,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,metformin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,glimepiride,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,glipizide,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,insulin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,sitagliptin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,diabetes medicine,empagliflozin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,cholesterol medicine,atorvastatin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,cholesterol medicine,rosuvastatin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,cholesterol medicine,simvastatin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,anticoagulant or antiplatelet,warfarin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,anticoagulant or antiplatelet,clopidogrel,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,anticoagulant or antiplatelet,apixaban,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,anticoagulant or antiplatelet,rivaroxaban,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,antibiotic,azithromycin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,antibiotic,clarithromycin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,antibiotic,ciprofloxacin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,antibiotic,amoxicillin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,antibiotic,levofloxacin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,lithium,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,digoxin,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,potassium supplements,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,calcium supplements,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,prednisolone,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.
+co-medication,other,fluconazole,UNVERIFIED,Name and category are copied from the project brief; clinical facts have not been independently checked.

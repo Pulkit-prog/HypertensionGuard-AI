@@ -1,0 +1,14 @@
+﻿factor_id,risk_factor,factor_type,data_type,applies_to,linked_outcome_in_document,value_or_threshold_in_document,source_pages,supporting_reference_in_text,usable_for_modelling
+E01,Dose,Drug-related,Numeric,ADRs in general,Severity of ADRs varies with dose,No numeric value or threshold,2,[3],Mention only
+E02,Age,Demographic,Numeric / categorical,ADRs in general; DDI significance,ADR severity; patient-specific DDI significance,No numeric value or threshold; no age groups,2;23;29,[3],Mention only
+E03,Renal function / renal impairment,Clinical / lab,"Numeric (eGFR, creatinine not given)","ADRs, ACE inhibitor ADRs, DDIs",ADR severity; hyperkalaemia and renal changes with ACE inhibitors (p12),No numeric value or threshold; no eGFR cut-offs,2;12;23,"[3,9]",Mention only
+E04,Co-existing diseases,Comorbidity,Categorical,ADRs in general; DDIs,"ADR severity; DDI significance; diabetes, cardiac conditions and kidney disease named as common co-conditions (p2)",No disease-level data,2;23,[3],Mention only
+E05,Concurrent potassium-sparing drugs or potassium supplements,Drug-related,Categorical,"ACE inhibitors, ARBs, MRAs","Hyperkalaemia (p12, p15)",No dose or potassium values,12;15,"[3,9];[2,3]",Mention only
+E06,Severe bradycardia or conduction disease,Clinical,Categorical,Beta blockers,Caution for further bradycardia (p14),No heart-rate threshold,14,"[2,3]",Mention only
+E07,Respiratory conditions with bronchospasm risk,Comorbidity,Categorical,Beta blockers,Bronchospasm (p14),No disease criteria,14,"[2,3]",Mention only
+E08,Non-selective beta-blocker use,Drug-related,Categorical,Beta blockers,Bronchospasm (p14),Agents not named; selectivity not classified,14,"[2,3]",Mention only
+E09,Susceptibility to slowed AV conduction,Clinical,Categorical,"Non-dihydropyridine CCBs (verapamil, diltiazem)",Bradycardia and AV conduction disturbance (p13),No ECG criteria,13,None visible,Mention only
+E10,Susceptibility to raised blood glucose,Clinical / metabolic,Categorical,Thiazide and thiazide-like diuretics,Increased blood glucose (p14),'Susceptible individuals' not defined,14,[3],Mention only
+E11,Duration of therapy / co-administration,Drug-related,Numeric,DDIs,Clinical significance of listed interactions (p23),No numeric value or threshold,23,None,Mention only
+E12,Polypharmacy,Drug-related,Numeric (count of drugs),DDIs; ADR monitoring,"Risk assessment in multi-drug regimens (p28, p30)",No numeric value or threshold,28;30,None,Mention only
+E13,Serum potassium level,Lab,Numeric,"ACE inhibitors, ARBs, MRAs",Hyperkalaemia; example of a record that could be flagged (p28),No reference range or alert threshold,12;15;28,"[3,9];[2,3]",Mention only
